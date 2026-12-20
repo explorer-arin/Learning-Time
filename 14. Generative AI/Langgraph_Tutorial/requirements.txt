@@ -1,0 +1,9 @@
+langchain
+langchain-groq
+python-dotenv
+ipykernel
+streamlit 
+langchain-core 
+langgraph
+langgraph-checkpoint-sqlite
+langchain-tavily
